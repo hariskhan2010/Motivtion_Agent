@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Motivation Agent</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Motivation Agent</h1>
+            <p>Get personalized motivational messages based on your mood</p>
+        </header>
+        
+        <main>
+            <div class="mood-selector">
+                <label for="mood">How are you feeling today?</label>
+                <select id="mood">
+                    <option value="">Select your mood...</option>
+                    <option value="happy">Happy 😊</option>
+                    <option value="sad">Sad 😢</option>
+                    <option value="anxious">Anxious 😰</option>
+                    <option value="excited">Excited 🤩</option>
+                    <option value="tired">Tired 😴</option>
+                    <option value="angry">Angry 😠</option>
+                    <option value="confused">Confused 🤔</option>
+                    <option value="motivated">Motivated 💪</option>
+                    <option value="lonely">Lonely 😔</option>
+                    <option value="grateful">Grateful 🙏</option>
+                </select>
+            </div>
+            
+            <button id="get-motivation-btn">Get Motivation</button>
+            
+            <div id="result-container" class="result-container">
+                <div id="motivation-message" class="motivation-message"></div>
+                <div id="loading" class="loading hidden">Generating your motivation...</div>
+            </div>
+        </main>
+        
+        <footer>
+            <p>Made with ❤️ to keep you motivated</p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
